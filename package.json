@@ -33,7 +33,7 @@
     "@thatopen/ui": "^3.1.0",
     "stats.js": "^0.17.0",
     "typescript": "5.4.2",
-    "vite": "5.1.6",
+    "vite": "6.4.2",
     "vite-plugin-dts": "3.7.3"
   },
   "version": "3.3.0"
